@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your dashboard — NorthBank Digital</title><meta name="description" content="NorthBank Digital dashboard — balances, transactions, cards, goals and settings.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5c46'/><text x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' fill='%23c8f169' text-anchor='middle'>N</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<nav><a href="index.html">Home</a><a href="accounts.html">Accounts</a><a href="cards.html">Cards</a><a href="loans.html">Loans</a><a href="invest.html">Invest</a><a href="about.html">About</a></nav>
+<div class="nav-actions">
+<button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+<span data-auth-actions><a class="btn ghost small" href="login.html">Sign in</a> <a class="btn small" href="signup.html">Open account</a></span>
+<button class="icon-btn burger" data-burger aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="dash" id="dashboard">
+<aside class="side">
+<div class="user"><span class="avatar" id="dash-avatar">NB</span><div><b id="dash-name">Customer</b><small id="dash-email"></small></div></div>
+<a data-nav="overview" class="active">🏠 Overview</a>
+<a data-nav="transactions">🧾 Transactions</a>
+<a data-nav="cards">💳 Cards</a>
+<a data-nav="goals">🎯 Savings goals</a>
+<a data-nav="notifications">🔔 Notifications</a>
+<a data-nav="settings">⚙️ Settings</a>
+<a id="logout-btn">↩️ Sign out</a>
+</aside>
+<main class="dash-main">
+
+<div data-view="overview">
+<h1>Good day, <span id="greet-name">there</span> 👋</h1>
+<p class="dash-sub">Here is your money at a glance. Total across all accounts: <b id="bal-total" style="color:var(--brand)"></b></p>
+<div class="bal-grid">
+<div class="bal-card main"><div class="lbl" id="acct-no">EVERYDAY CHECKING</div><div class="amt" id="bal-checking">$0</div><small>Available now · early direct deposit on</small></div>
+<div class="bal-card"><div class="lbl">HIGH-YIELD SAVINGS · 4.60% APY</div><div class="amt" id="bal-savings">$0</div><small>Interest paid monthly</small></div>
+<div class="bal-card"><div class="lbl">INVESTMENTS</div><div class="amt" id="bal-invest">$0</div><small>Balanced portfolio · auto-invest on</small></div>
+</div>
+<div class="quick">
+<button class="btn" data-money="transfer">↗️ Send money</button>
+<button class="btn ghost" data-money="bill">🧾 Pay a bill</button>
+<button class="btn ghost" data-money="topup">⬇️ Add money</button>
+<button class="btn ghost" data-money="move">🐷 Move to savings</button>
+</div>
+<div class="panel"><h3>Cash flow — last 6 months</h3><p class="hint">Money in vs. money out, updated as you transact.</p>
+<canvas id="cashflow" style="width:100%"></canvas></div>
+<div class="panel"><h3>Recent activity</h3><p class="hint">Your latest payments and deposits.</p>
+<table id="recent-tx"></table>
+<p style="margin-top:16px"><button class="btn small ghost" data-goto="transactions">See all transactions →</button></p></div>
+</div>
+
+<div data-view="transactions" style="display:none">
+<h1>Transactions</h1><p class="dash-sub" id="tx-summary"></p>
+<div class="toolbar">
+<input class="input grow" id="tx-search" type="search" placeholder="🔎 Search payments — try “salary” or “groceries”">
+<select class="input" id="tx-cat"><option value="all">All categories</option><option>Income</option><option>Housing</option><option>Groceries</option><option>Transport</option><option>Savings</option><option>Utilities</option><option>Dining</option><option>Entertainment</option><option>Health</option><option>Transfer</option></select>
+<select class="input" id="tx-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="amount-desc">Largest amount</option><option value="amount-asc">Smallest amount</option></select>
+<button class="btn small ghost" id="tx-export">⬇️ Export CSV</button>
+</div>
+<div class="panel" style="padding:10px 26px"><table id="all-tx"></table>
+<div class="empty" id="tx-empty" style="display:none"><div class="ic">🧾</div><b>No transactions match.</b><br>Try a different search or category.</div></div>
+</div>
+
+<div data-view="cards" style="display:none">
+<h1>Your cards</h1><p class="dash-sub">Freeze, unfreeze and set daily limits — changes apply instantly.</p>
+<div class="grid2" id="cards-grid" style="margin-bottom:22px"></div>
+<button class="btn" id="new-card-btn">＋ Create a virtual card</button>
+</div>
+
+<div data-view="goals" style="display:none">
+<h1>Savings goals</h1><p class="dash-sub">Small, regular top-ups beat big, rare ones. Add $50 whenever you like.</p>
+<div class="panel"><h3>Your goals</h3><div id="goals-list"></div></div>
+<div class="panel"><h3>Start a new goal</h3><p class="hint">A trip, a deposit, a safety net — name it and give it a target.</p>
+<form id="goal-form" novalidate>
+<div class="grid2">
+<div class="field"><label class="f" for="goal-name">Goal name</label><input class="input" id="goal-name" placeholder="e.g. New laptop"><div class="err"></div></div>
+<div class="field"><label class="f" for="goal-target">Target amount ($)</label><input class="input" id="goal-target" type="number" min="50" step="50" placeholder="e.g. 1500"><div class="err"></div></div>
+</div>
+<button class="btn" type="submit">Create goal</button></form></div>
+</div>
+
+<div data-view="notifications" style="display:none">
+<h1>Notifications</h1><p class="dash-sub" id="notif-count"></p>
+<div class="panel"><div id="notif-list"></div>
+<p style="margin-top:18px"><button class="btn small ghost" id="notif-read">Mark all as read</button></p></div>
+</div>
+
+<div data-view="settings" style="display:none">
+<h1>Settings</h1><p class="dash-sub">Your profile and preferences, saved instantly.</p>
+<div class="panel"><h3>Profile</h3><p class="hint">This name appears on your cards and statements.</p>
+<form id="profile-form" novalidate>
+<div class="grid2">
+<div class="field"><label class="f" for="pf-name">Full name</label><input class="input" id="pf-name"><div class="err"></div></div>
+<div class="field"><label class="f" for="pf-email">Email</label><input class="input" id="pf-email" disabled></div>
+</div>
+<button class="btn" type="submit">Save profile</button></form></div>
+<div class="panel"><h3>Preferences</h3>
+<div class="set-row"><div><b>Instant payment alerts</b><p>A notification for every card payment and transfer.</p></div><label class="switch"><input type="checkbox" id="set-alerts"><i></i></label></div>
+<div class="set-row"><div><b>Weekly money summary</b><p>Your balances and spending, every Monday morning.</p></div><label class="switch"><input type="checkbox" id="set-weekly"><i></i></label></div>
+<div class="set-row"><div><b>Round-up savings</b><p>Round card payments up to the nearest dollar into savings.</p></div><label class="switch"><input type="checkbox" id="set-roundup"><i></i></label></div>
+</div>
+<div class="panel"><h3>Security</h3><p class="hint">Your password is stored only as a salted hash in this browser and is never sent to a server.</p>
+<a class="btn ghost" href="forgot.html">Change password</a></div>
+</div>
+
+</main></div>
+
+<div class="modal-bg" id="money-modal"><div class="modal">
+<h3 id="mm-title">Send money</h3><p class="hint" id="mm-hint"></p>
+<form id="money-form" novalidate>
+<div class="field"><label class="f" id="mm-to-label" for="mm-to">Recipient</label><input class="input" id="mm-to" placeholder="Name or email"><div class="err"></div></div>
+<div class="field"><label class="f" for="mm-amount">Amount ($)</label><input class="input" id="mm-amount" type="number" min="0.01" step="0.01" placeholder="e.g. 120"><div class="err"></div></div>
+<p style="color:var(--muted);font-size:14px;margin-bottom:18px" id="mm-balance"></p>
+<div style="display:flex;gap:10px"><button class="btn" type="submit" id="mm-submit" style="flex:1;justify-content:center">Confirm</button>
+<button class="btn ghost" type="button" id="mm-close">Cancel</button></div>
+</form></div></div>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<p style="margin:16px 0;max-width:320px;font-size:14.5px">Everyday banking, high-yield savings, cards and investing — one calm, clear account for your whole financial life.</p>
+<form data-newsletter style="display:flex;gap:8px;max-width:360px"><input class="input" type="email" placeholder="Email for money tips" aria-label="Email for newsletter"><button class="btn lime small" type="submit">Join</button></form></div>
+<div><h4>Banking</h4><a href="accounts.html">Checking &amp; savings</a><a href="cards.html">Debit &amp; credit cards</a><a href="loans.html">Loans &amp; mortgages</a><a href="invest.html">Investing</a></div>
+<div><h4>Company</h4><a href="about.html">About NorthBank</a><a href="contact.html">Contact us</a><a href="faq.html">Help &amp; FAQ</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h4>Account</h4><a href="signup.html">Open an account</a><a href="login.html">Sign in</a><a href="forgot.html">Reset password</a><a href="faq.html">Security centre</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 NorthBank Digital. All rights reserved.</span><span>Deposits insured up to $250,000 per depositor. APYs shown are variable and may change.</span></div>
+</div></footer>
+<script src="script.js"></script></body></html>

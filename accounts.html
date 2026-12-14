@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accounts — NorthBank Digital</title><meta name="description" content="Compare NorthBank checking, savings, business and family accounts.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5c46'/><text x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' fill='%23c8f169' text-anchor='middle'>N</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<nav><a href="index.html">Home</a><a href="accounts.html" class=active>Accounts</a><a href="cards.html">Cards</a><a href="loans.html">Loans</a><a href="invest.html">Invest</a><a href="about.html">About</a></nav>
+<div class="nav-actions">
+<button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+<span data-auth-actions><a class="btn ghost small" href="login.html">Sign in</a> <a class="btn small" href="signup.html">Open account</a></span>
+<button class="icon-btn burger" data-burger aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="page-hero"><div class="wrap"><span class="eyebrow">Accounts</span><h1>An account for every stage of money</h1>
+<p>Search and compare rates. Every account opens online in minutes, with no monthly fees and no minimum balance.</p></div></div>
+<section><div class="wrap">
+<div class="toolbar">
+<input class="input grow" id="prod-search" type="search" placeholder="🔎 Search accounts — try “savings” or “business”">
+<select class="input" id="prod-cat"><option value="all">All types</option><option value="checking">Checking</option><option value="savings">Savings</option><option value="business">Business</option><option value="family">Family</option></select>
+<select class="input" id="prod-sort"><option value="featured">Sort: Featured</option><option value="rate-desc">Highest rate</option><option value="rate-asc">Lowest rate</option></select>
+</div>
+<div class="grid3"><div class="card" data-product data-cat="checking" data-rate="0.1"><img class="ph" src="images/card-laptop.jpg" alt="Everyday Checking"><span class="pill gray">Checking</span><h3 style="margin-top:12px">Everyday Checking</h3><p>Our flagship current account with early direct deposit, instant transfers and zero monthly fees.</p><div class="rate">0.10%</div><p>0.10% APY on balances</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="savings" data-rate="4.6"><img class="ph" src="images/savings.jpg" alt="High-Yield Savings"><span class="pill gray">Savings</span><h3 style="margin-top:12px">High-Yield Savings</h3><p>Grow your emergency fund faster with monthly interest, goals and automatic round-ups.</p><div class="rate">4.60%</div><p>4.60% APY, paid monthly</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="savings" data-rate="4.25"><img class="ph" src="images/planning.jpg" alt="Goal Saver"><span class="pill gray">Savings</span><h3 style="margin-top:12px">Goal Saver</h3><p>Name your goal, set a target date, and let small automatic deposits do the heavy lifting.</p><div class="rate">4.25%</div><p>4.25% APY + goal tools</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="checking" data-rate="0.05"><img class="ph" src="images/mobile-trading.jpg" alt="Student Checking"><span class="pill gray">Checking</span><h3 style="margin-top:12px">Student Checking</h3><p>Built for campus life: no fees, free ATM access nationwide and budgeting tools that teach as you spend.</p><div class="rate">0.05%</div><p>$0 fees until you graduate</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="checking" data-rate="0.1"><img class="ph" src="images/advisor.jpg" alt="Joint Household Account"><span class="pill gray">Checking</span><h3 style="margin-top:12px">Joint Household Account</h3><p>Shared spending with individual cards, shared goals and a clear view of who paid for what.</p><div class="rate">0.10%</div><p>Two cards included</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="business" data-rate="0.35"><img class="ph" src="images/business.jpg" alt="Business Checking"><span class="pill gray">Business</span><h3 style="margin-top:12px">Business Checking</h3><p>Invoicing, team cards with limits, and accounting exports for freelancers and small teams.</p><div class="rate">0.35%</div><p>0.35% APY, no transaction fees</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="savings" data-rate="5.1"><img class="ph" src="images/calculator.jpg" alt="Fixed-Term Deposit"><span class="pill gray">Savings</span><h3 style="margin-top:12px">Fixed-Term Deposit</h3><p>Lock in our highest rate for 12 months. Perfect for money you will not need until next year.</p><div class="rate">5.10%</div><p>5.10% APY for 12 months</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="family" data-rate="3.0"><img class="ph" src="images/insights.jpg" alt="Kids & Teens Account"><span class="pill gray">Family</span><h3 style="margin-top:12px">Kids & Teens Account</h3><p>A first account with parental controls, chore-based allowances and a savings rate that rewards patience.</p><div class="rate">3.00%</div><p>3.00% APY, parent controls</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div><div class="card" data-product data-cat="business" data-rate="0.5"><img class="ph" src="images/desk.jpg" alt="Freelancer Account"><span class="pill gray">Business</span><h3 style="margin-top:12px">Freelancer Account</h3><p>Separate work from life: automatic tax pots, invoice tracking and same-day payouts.</p><div class="rate">0.50%</div><p>0.50% APY + tax pot</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Open this account</a></p></div></div>
+<div class="empty" id="prod-empty" style="display:none"><div class="ic">🔎</div><b>No accounts match that search.</b><br>Try a different keyword or clear the filters.</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap split">
+<img class="big" src="images/towers.jpg" alt="NorthBank headquarters towers against the sky">
+<div><span class="kicker">Safe by design</span><h2>Your deposits, protected</h2>
+<ul class="checks">
+<li><b>Insured up to $250,000</b> per depositor, per account category</li>
+<li><b>Biometric sign-in</b> and instant transaction alerts</li>
+<li><b>Card freeze in one tap</b> if anything looks wrong</li>
+<li><b>24/7 human support</b> inside the app and by phone</li>
+</ul>
+<a class="btn ghost" href="faq.html">Read the security FAQ</a></div>
+</div></section>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<p style="margin:16px 0;max-width:320px;font-size:14.5px">Everyday banking, high-yield savings, cards and investing — one calm, clear account for your whole financial life.</p>
+<form data-newsletter style="display:flex;gap:8px;max-width:360px"><input class="input" type="email" placeholder="Email for money tips" aria-label="Email for newsletter"><button class="btn lime small" type="submit">Join</button></form></div>
+<div><h4>Banking</h4><a href="accounts.html">Checking &amp; savings</a><a href="cards.html">Debit &amp; credit cards</a><a href="loans.html">Loans &amp; mortgages</a><a href="invest.html">Investing</a></div>
+<div><h4>Company</h4><a href="about.html">About NorthBank</a><a href="contact.html">Contact us</a><a href="faq.html">Help &amp; FAQ</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h4>Account</h4><a href="signup.html">Open an account</a><a href="login.html">Sign in</a><a href="forgot.html">Reset password</a><a href="faq.html">Security centre</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 NorthBank Digital. All rights reserved.</span><span>Deposits insured up to $250,000 per depositor. APYs shown are variable and may change.</span></div>
+</div></footer>
+<script src="script.js"></script></body></html>

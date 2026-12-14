@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cards — NorthBank Digital</title><meta name="description" content="NorthBank debit, credit, virtual and business cards with instant controls.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5c46'/><text x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' fill='%23c8f169' text-anchor='middle'>N</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<nav><a href="index.html">Home</a><a href="accounts.html">Accounts</a><a href="cards.html" class=active>Cards</a><a href="loans.html">Loans</a><a href="invest.html">Invest</a><a href="about.html">About</a></nav>
+<div class="nav-actions">
+<button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+<span data-auth-actions><a class="btn ghost small" href="login.html">Sign in</a> <a class="btn small" href="signup.html">Open account</a></span>
+<button class="icon-btn burger" data-burger aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="page-hero"><div class="wrap"><span class="eyebrow">Cards</span><h1>Cards you control, not the other way round</h1>
+<p>Freeze, limit and track every card from your dashboard. Search the range below.</p></div></div>
+<section><div class="wrap">
+<div class="toolbar">
+<input class="input grow" id="prod-search" type="search" placeholder="🔎 Search cards — try “travel” or “virtual”">
+<select class="input" id="prod-cat"><option value="all">All cards</option><option value="debit">Debit</option><option value="credit">Credit</option><option value="virtual">Virtual</option><option value="business">Business</option></select>
+<select class="input" id="prod-sort"><option value="featured">Sort: Featured</option><option value="rate-desc">Highest rewards</option><option value="rate-asc">Lowest rewards</option></select>
+</div>
+<div class="grid3"><div class="card" data-product data-cat="debit" data-rate="0"><img class="ph" src="images/card-laptop.jpg" alt="Everyday Debit Card"><span class="pill gray">Debit</span><h3 style="margin-top:12px">Everyday Debit Card</h3><p>Free with every checking account. Instant freeze, daily limits and real-time alerts included.</p><div class="rate">$0 annual fee</div><p>$0 annual fee</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div><div class="card" data-product data-cat="credit" data-rate="2"><img class="ph" src="images/savings.jpg" alt="Gold Credit Card"><span class="pill gray">Credit</span><h3 style="margin-top:12px">Gold Credit Card</h3><p>Earn 2% cashback on groceries and transport, 1% everywhere else. Paid into savings monthly.</p><div class="rate">2% cashback</div><p>2% cashback, $0 first year</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div><div class="card" data-product data-cat="credit" data-rate="3"><img class="ph" src="images/mobile-trading.jpg" alt="Platinum Travel Card"><span class="pill gray">Credit</span><h3 style="margin-top:12px">Platinum Travel Card</h3><p>3x points on travel, airport lounge access and no foreign transaction fees anywhere on Earth.</p><div class="rate">3x travel points</div><p>3x travel points</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div><div class="card" data-product data-cat="virtual" data-rate="0"><img class="ph" src="images/analytics.jpg" alt="Virtual Card"><span class="pill gray">Virtual</span><h3 style="margin-top:12px">Virtual Card</h3><p>A fresh card number for online shopping, created and deleted in seconds from your dashboard.</p><div class="rate">Instant</div><p>Instant, unlimited</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div><div class="card" data-product data-cat="business" data-rate="1.5"><img class="ph" src="images/business.jpg" alt="Business Expense Card"><span class="pill gray">Business</span><h3 style="margin-top:12px">Business Expense Card</h3><p>Team cards with per-person limits, receipt capture and automatic expense categories.</p><div class="rate">1.5% cashback</div><p>1.5% cashback</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div><div class="card" data-product data-cat="debit" data-rate="0"><img class="ph" src="images/insights.jpg" alt="Teen Debit Card"><span class="pill gray">Debit</span><h3 style="margin-top:12px">Teen Debit Card</h3><p>Spending controls for parents, independence for teens, and alerts for every purchase.</p><div class="rate">Parent controls included</div><p>Parent controls included</p><p style="margin-top:16px"><a class="btn small" href="signup.html">Get this card</a></p></div></div>
+<div class="empty" id="prod-empty" style="display:none"><div class="ic">💳</div><b>No cards match that search.</b><br>Try a different keyword or clear the filters.</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta-band">
+<h2>Manage cards from your dashboard</h2><p>Freeze a card, raise a limit or create a virtual card — changes apply instantly, day or night.</p>
+<a class="btn lime" href="dashboard.html">Open your dashboard</a></div></div></section>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<p style="margin:16px 0;max-width:320px;font-size:14.5px">Everyday banking, high-yield savings, cards and investing — one calm, clear account for your whole financial life.</p>
+<form data-newsletter style="display:flex;gap:8px;max-width:360px"><input class="input" type="email" placeholder="Email for money tips" aria-label="Email for newsletter"><button class="btn lime small" type="submit">Join</button></form></div>
+<div><h4>Banking</h4><a href="accounts.html">Checking &amp; savings</a><a href="cards.html">Debit &amp; credit cards</a><a href="loans.html">Loans &amp; mortgages</a><a href="invest.html">Investing</a></div>
+<div><h4>Company</h4><a href="about.html">About NorthBank</a><a href="contact.html">Contact us</a><a href="faq.html">Help &amp; FAQ</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h4>Account</h4><a href="signup.html">Open an account</a><a href="login.html">Sign in</a><a href="forgot.html">Reset password</a><a href="faq.html">Security centre</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 NorthBank Digital. All rights reserved.</span><span>Deposits insured up to $250,000 per depositor. APYs shown are variable and may change.</span></div>
+</div></footer>
+<script src="script.js"></script></body></html>

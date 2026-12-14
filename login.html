@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in — NorthBank Digital</title><meta name="description" content="Sign in to your NorthBank Digital account.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5c46'/><text x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' fill='%23c8f169' text-anchor='middle'>N</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<nav><a href="index.html">Home</a><a href="accounts.html">Accounts</a><a href="cards.html">Cards</a><a href="loans.html">Loans</a><a href="invest.html">Invest</a><a href="about.html">About</a></nav>
+<div class="nav-actions">
+<button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+<span data-auth-actions><a class="btn ghost small" href="login.html">Sign in</a> <a class="btn small" href="signup.html">Open account</a></span>
+<button class="icon-btn burger" data-burger aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="auth-wrap">
+<div class="auth-side"><span class="eyebrow">NorthBank Digital</span>
+<h1 style="font-size:40px;letter-spacing:-1px;margin:16px 0 12px">Welcome back to calm banking.</h1>
+<p style="color:#c4ddd2;max-width:460px">Check balances, move money, freeze a card or top up a goal — everything is exactly where you left it.</p>
+<img src="images/desk.jpg" alt="">
+<div class="trust-row" style="margin-top:28px"><div><b>2.4M+</b>customers</div><div><b>$0</b>monthly fees</div><div><b>4.60%</b>savings APY</div></div>
+</div>
+<div class="auth-main"><div class="auth-box">
+<h1>Sign in</h1><p class="sub">Use the email and password you opened your account with.</p>
+<form id="login-form" novalidate>
+<div class="field"><label class="f" for="li-email">Email</label><input class="input" id="li-email" type="email" placeholder="you@example.com" autocomplete="email"><div class="err"></div></div>
+<div class="field"><label class="f" for="li-password">Password</label>
+<div class="pw-wrap"><input class="input" id="li-password" type="password" placeholder="Your password" autocomplete="current-password"><button type="button" data-pw-toggle aria-label="Show password">👁️</button></div><div class="err"></div></div>
+<div style="text-align:right;margin:-6px 0 18px"><a href="forgot.html" style="color:var(--brand);font-weight:600;font-size:14px">Forgot your password?</a></div>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Sign in securely</button>
+</form>
+<p class="form-note">New to NorthBank? <a href="signup.html" style="color:var(--brand);font-weight:700">Open a free account</a></p>
+</div></div>
+</div><footer><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="mark">N</span><span>NorthBank<small>DIGITAL</small></span></a>
+<p style="margin:16px 0;max-width:320px;font-size:14.5px">Everyday banking, high-yield savings, cards and investing — one calm, clear account for your whole financial life.</p>
+<form data-newsletter style="display:flex;gap:8px;max-width:360px"><input class="input" type="email" placeholder="Email for money tips" aria-label="Email for newsletter"><button class="btn lime small" type="submit">Join</button></form></div>
+<div><h4>Banking</h4><a href="accounts.html">Checking &amp; savings</a><a href="cards.html">Debit &amp; credit cards</a><a href="loans.html">Loans &amp; mortgages</a><a href="invest.html">Investing</a></div>
+<div><h4>Company</h4><a href="about.html">About NorthBank</a><a href="contact.html">Contact us</a><a href="faq.html">Help &amp; FAQ</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h4>Account</h4><a href="signup.html">Open an account</a><a href="login.html">Sign in</a><a href="forgot.html">Reset password</a><a href="faq.html">Security centre</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 NorthBank Digital. All rights reserved.</span><span>Deposits insured up to $250,000 per depositor. APYs shown are variable and may change.</span></div>
+</div></footer>
+<script src="script.js"></script></body></html>
